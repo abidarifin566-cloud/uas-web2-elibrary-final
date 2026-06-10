@@ -1,0 +1,30 @@
+# CodeIgniter runtime
+/application/logs/*
+!/application/logs/index.html
+/application/cache/*
+!/application/cache/index.html
+/ci_sessions/*
+
+# Uploads (isi file; struktur folder tetap di repo jika ada)
+/uploads/covers/*
+!/uploads/covers/.gitkeep
+/uploads/thumbs/*
+!/uploads/thumbs/.gitkeep
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment & secrets
+.env
+application/config/database.local.php
+
+# Composer (uncomment baris bawah jika ingin vendor tidak di-commit)
+# /vendor/
+
+# Utilitas lokal
+genhash.php
